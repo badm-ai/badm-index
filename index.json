@@ -1,0 +1,9 @@
+{
+  "version": "1.0",
+  "updated_at": "2026-04-10T17:16:50.364925Z",
+  "shards": [],
+  "retention_policy": {
+    "ndjson_retention_days": 30,
+    "parquet_retention_months": 12
+  }
+}
